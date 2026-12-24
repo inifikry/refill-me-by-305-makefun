@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "hi. 3pm, empty since your 2pm meeting. i heard everything, "
-    "and the kettle is dying to know. refill me by 3:05 and i saw nothing."
+    "hi. 3pm, still empty since your 2pm meeting. i heard everything. "
+    "the kettle is dying to know. refill me by 3:05 and i saw nothing."
 )
 
 

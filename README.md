@@ -6,6 +6,8 @@
 
 A small Python program that writes one witty text message from an empty
 desk coffee mug begging its owner for a 3 PM refill to `/output/entry.txt`.
+The mug's plea leans on deadpan office blackmail: it overheard the 2 PM
+meeting, the kettle wants details, and a refill by 3:05 buys its silence.
 
 Run it with:
 
